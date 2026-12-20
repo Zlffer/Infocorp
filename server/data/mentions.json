@@ -1,0 +1,23 @@
+{
+  "wpn-malorian": ["Malorian"],
+  "wpn-skippy": ["Скіппі"],
+  "wpn-shingen-mk5": ["Shingen Mark V"],
+  "wpn-db2-satara": ["Satara"],
+  "cyb-apogee": ["Sandevistan Apogee", "Sandevistan"],
+  "cyb-rippler": ["Tetratronic Rippler"],
+  "cyb-berserk": ["Berserk"],
+  "cyb-kiroshi-cockatrice": ["Cockatrice"],
+  "cyb-mantis-blades": ["Mantis Blades"],
+  "chr-v": ["Ві"],
+  "chr-johnny": ["Джонні Сільвергенд*", "Джонні", "Сільвергенд*"],
+  "chr-jackie": ["Джекі Веллс*", "Джекі"],
+  "chr-panam": ["Панам Палмер", "Панам"],
+  "chr-judy": ["Джуді Альварес", "Джуді"],
+  "chr-takemura": ["Горо Такемур*", "Такемур*"],
+  "chr-songbird": ["Сонгбьорд", "Со Мі", "Songbird"],
+  "chr-reed": ["Соломон* Рід*", "Рід", "Ріда", "Ріду", "Рідом", "Ріді"],
+  "chr-smasher": ["Адам* Смешер*", "Смешер*"],
+  "qst-ghost-town": ["Ghost Town", "Riders on the Storm"],
+  "qst-dog-eat-dog": ["Dog Eat Dog", "Spider and the Fly"],
+  "qst-nocturne": ["Nocturne"]
+}

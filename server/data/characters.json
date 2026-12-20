@@ -1,0 +1,201 @@
+[
+  {
+    "id": "chr-johnny",
+    "code": "CHR-01",
+    "name": "Johnny Silverhand",
+    "nameUa": "Джонні Сільвергенд",
+    "role": "Рокербой / Енграма Relic",
+    "faction": "Samurai",
+    "status": "Енграма",
+    "dlc": false,
+    "summary": "Легендарний фронтмен гурту Samurai та запеклий ворог корпорації Arasaka, чия свідомість потрапила на біочіп Relic у голові Ві.",
+    "bio": "Після штурму вежі Arasaka у 2023 році Джонні був оцифрований за допомогою Soulkiller. Його стосунки з Ві безпосередньо впливають на доступ до секретного фіналу «Don't Fear The Reaper».",
+    "questIds": [
+      "qst-the-heist",
+      "qst-chippin-in",
+      "qst-nocturne"
+    ],
+    "weaponIds": [
+      "wpn-malorian"
+    ],
+    "image": "johnny-silverhand",
+    "aliases": "Сільверхенд Джоні",
+    "imageFocus": "56% 0%"
+  },
+  {
+    "id": "chr-jackie",
+    "code": "CHR-09",
+    "name": "Jackie Welles",
+    "nameUa": "Джекі Веллс",
+    "role": "Найманець, найкращий друг Ві",
+    "faction": "Heywood",
+    "status": "Залежить від сюжету",
+    "dlc": false,
+    "summary": "Напарник і найкращий друг Ві, який мріє потрапити до легенд Afterlife.",
+    "bio": "Джекі супроводжує Ві весь перший акт. Рішення про його тіло наприкінці The Heist визначає, чи попрощаєшся ти з ним у Heroes і чи отримаєш його пістолети.",
+    "questIds": [
+      "qst-lifepath",
+      "qst-the-pickup",
+      "qst-the-heist"
+    ],
+    "weaponIds": [
+      "wpn-la-chingona-dorada"
+    ],
+    "image": "jackie-welles",
+    "aliases": "Джекі Велс",
+    "imageFocus": "50% 35%"
+  },
+  {
+    "id": "chr-panam",
+    "code": "CHR-02",
+    "name": "Panam Palmer",
+    "nameUa": "Панам Палмер",
+    "role": "Снайперка / Лідерка клану",
+    "faction": "Aldecaldos",
+    "status": "Активна",
+    "dlc": false,
+    "summary": "Харизматична й принципова кочівниця з Badlands, одна з найближчих союзниць Ві та ключ до фіналу «The Star».",
+    "bio": "Покинувши Найт-Сіті після конфлікту з Солом, Панам береться за ризиковані контракти. Виконання її лінії відкриває доступ до гвинтівки Overwatch і підтримки клану Альдекальдос.",
+    "questIds": [
+      "qst-ghost-town",
+      "qst-nocturne"
+    ],
+    "weaponIds": [
+      "wpn-overwatch",
+      "wpn-widget"
+    ],
+    "image": "panam-palmer",
+    "aliases": "Панам Пальмер",
+    "imageFocus": "50% 0%"
+  },
+  {
+    "id": "chr-judy",
+    "code": "CHR-03",
+    "name": "Judy Alvarez",
+    "nameUa": "Джуді Альварес",
+    "role": "Технік брейндансів",
+    "faction": "The Mox",
+    "status": "Активна",
+    "dlc": false,
+    "summary": "Талановита редакторка брейндансів із банди The Mox, яка допомагає Ві розслідувати долю Евелін Паркер.",
+    "bio": "Джуді монтує брейнданси краще за всіх у місті. Її лінія показує закулісся клубу Clouds і продовжується після порятунку Евелін.",
+    "questIds": [
+      "qst-automatic-love",
+      "qst-disasterpiece"
+    ],
+    "weaponIds": [],
+    "image": "judy-alvarez",
+    "aliases": "Джуді Альварез",
+    "imageFocus": "50% 33%"
+  },
+  {
+    "id": "chr-takemura",
+    "code": "CHR-04",
+    "name": "Goro Takemura",
+    "nameUa": "Горо Такемура",
+    "role": "Колишній охоронець Сабуро",
+    "faction": "Arasaka",
+    "status": "Залежить від вибору",
+    "dlc": false,
+    "summary": "Відданий самурай корпорації Arasaka, якого підставили після смерті Сабуро Арасаки; головний союзник на шляху до Ханако.",
+    "bio": "У квесті «Play It Safe» доля Такемури повністю залежить від рішення гравця: повернутися під обстрілом чи негайно покинути квартиру.",
+    "questIds": [
+      "qst-the-heist",
+      "qst-gimme-danger",
+      "qst-play-it-safe",
+      "qst-nocturne"
+    ],
+    "weaponIds": [],
+    "image": "goro-takemura",
+    "aliases": "Горо Такемура",
+    "imageFocus": "50% 8%"
+  },
+  {
+    "id": "chr-songbird",
+    "code": "CHR-05",
+    "name": "So Mi (Songbird)",
+    "nameUa": "Со Мі (Сонгбьорд)",
+    "role": "Нетраннерка FIA",
+    "faction": "NUSA / FIA",
+    "status": "Залежить від вибору",
+    "dlc": true,
+    "summary": "Елітна нетраннерка, яка працює за межею Blackwall і стає центральною фігурою шпигунського трилера Phantom Liberty.",
+    "bio": "Вона обіцяє Ві порятунок від Relic, але її власна свобода вступає в конфлікт з інтересами президента NUSA та Соломона Ріда.",
+    "questIds": [
+      "qst-dog-eat-dog",
+      "qst-firestarter",
+      "qst-somewhat-damaged"
+    ],
+    "weaponIds": [],
+    "image": "songbird",
+    "aliases": "Пісенна пташка Сонгберд Со Мі",
+    "imageFocus": "50% 39%"
+  },
+  {
+    "id": "chr-reed",
+    "code": "CHR-06",
+    "name": "Solomon Reed",
+    "nameUa": "Соломон Рід",
+    "role": "Сплячий агент FIA",
+    "faction": "NUSA / FIA",
+    "status": "Залежить від вибору",
+    "dlc": true,
+    "summary": "Ветеран розвідки FIA, який сім років чекав наказу. Вірний обов'язку навіть тоді, коли це шкодить друзям.",
+    "bio": "Підтримка Ріда у квесті «Firestarter» веде в комплекс Cynosure, де можна добути заборонену зброю Erebus.",
+    "questIds": [
+      "qst-get-it-together",
+      "qst-firestarter",
+      "qst-somewhat-damaged"
+    ],
+    "weaponIds": [
+      "wpn-her-majesty",
+      "wpn-erebus"
+    ],
+    "image": "solomon-reed",
+    "aliases": "Соломон Рід",
+    "imageFocus": "50% 18%"
+  },
+  {
+    "id": "chr-smasher",
+    "code": "CHR-07",
+    "name": "Adam Smasher",
+    "nameUa": "Адам Смешер",
+    "role": "Голова безпеки Arasaka",
+    "faction": "Arasaka",
+    "status": "Фінальний бос",
+    "dlc": false,
+    "summary": "Майже повністю механізований найманець Arasaka. Саме він стояв за загибеллю багатьох легенд Найт-Сіті.",
+    "bio": "Після перемоги над Смешером у фіналі можна повернутися на корабель Ebunike й забрати з його сховища креслення Ba Xing Chong.",
+    "questIds": [
+      "qst-the-heist",
+      "qst-nocturne"
+    ],
+    "weaponIds": [
+      "wpn-ba-xing-chong"
+    ],
+    "image": "adam-smasher",
+    "aliases": "Адам Смешер Смашер",
+    "imageFocus": "50% 8%"
+  },
+  {
+    "id": "chr-v",
+    "code": "CHR-08",
+    "name": "V (Vincent / Valerie)",
+    "nameUa": "Ві (Головний герой)",
+    "role": "Найманець / Еджраннер",
+    "faction": "Незалежний",
+    "status": "Протагоніст",
+    "dlc": false,
+    "summary": "Найманець із Найт-Сіті, чия доля назавжди змінюється після невдалого пограбування Konpeki Plaza.",
+    "bio": "Вибір життєвого шляху (Corpo, Streetkid, Nomad), прокачка атрибутів, кіберімпланти та союзники повністю визначаються гравцем.",
+    "questIds": [
+      "qst-lifepath",
+      "qst-the-heist",
+      "qst-nocturne"
+    ],
+    "weaponIds": [],
+    "image": "v",
+    "aliases": "Вінсент Валері",
+    "imageFocus": "50% 18%"
+  }
+]

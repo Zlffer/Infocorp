@@ -1,0 +1,253 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-obsidian: #0b0c0e;
+    --bg-shell: #121418;
+    --bg-elevated: #161920;
+    --border-hairline: #262b36;
+    --accent-crimson: #e1262d;
+  }
+
+  * {
+    border-color: #262b36;
+  }
+
+  html {
+    background-color: var(--bg-obsidian);
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-obsidian);
+    color: #f2f3f5;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background-color: #e1262d;
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e1262d;
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Play', 'IBM Plex Sans', sans-serif;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Custom tactical scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0e1014;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2f3542;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e1262d;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 px-4 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply cut-corner-btn bg-signal-red text-white hover:bg-signal-deep;
+  }
+  .btn-secondary {
+    @apply border border-graphite-600 bg-graphite-900 text-ink-primary hover:border-graphite-500 hover:bg-graphite-800;
+  }
+  .btn-quiet {
+    @apply text-ink-secondary hover:bg-graphite-800 hover:text-ink-primary;
+  }
+  .field {
+    @apply h-11 w-full border border-graphite-600 bg-obsidian px-3 text-base text-ink-primary placeholder:text-ink-muted focus:border-signal-bright focus:outline-none focus-visible:outline-none sm:text-sm;
+  }
+  .chip {
+    @apply inline-flex min-h-[40px] items-center border border-graphite-700 bg-graphite-900 px-3 text-sm font-medium text-ink-secondary transition-colors hover:border-graphite-500 hover:text-ink-primary;
+  }
+  .chip[aria-pressed='true'] {
+    @apply border-signal-red bg-signal-red text-white;
+  }
+  .image-stage {
+    background: radial-gradient(ellipse at 50% 45%, #667085 0%, #3a4252 48%, #1b1f27 100%);
+  }
+  .hatch {
+    background: repeating-linear-gradient(-52deg, #e1262d 0 5px, transparent 5px 10px);
+  }
+
+  /* Панель деталей: нативний <dialog>, тому фокус і Esc працюють самі. */
+  .drawer {
+    margin: 0 0 0 auto !important; /* не дає відступам батьківської сітки зсунути панель */
+    height: 100dvh;
+    max-height: none;
+    width: min(100vw, 620px);
+    max-width: none;
+    padding: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    color: #f2f3f5;
+    background: #121418;
+    border-left: 1px solid #353c4b;
+  }
+  .drawer-left {
+    margin: 0 auto 0 0 !important;
+    width: min(86vw, 320px);
+    border-left: 0;
+    border-right: 1px solid #353c4b;
+  }
+  .drawer::backdrop {
+    background: rgba(5, 6, 8, 0.78);
+  }
+  .drawer[open] {
+    animation: drawerIn 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Precision chamfered cut on top-right or bottom-right corners */
+  .cut-corner-sm {
+    clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+  }
+
+  .cut-corner-md {
+    clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+  }
+
+  .cut-corner-btn {
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+  }
+
+  /* Subtle corner reticle accent for key tactical panels */
+  .tactical-panel {
+    position: relative;
+    background-color: #121418;
+    border: 1px solid #262b36;
+  }
+
+  .tactical-panel::before,
+  .tactical-panel::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    pointer-events: none;
+  }
+
+  .tactical-panel::before {
+    top: -1px;
+    left: -1px;
+    border-top: 2px solid #535c6e;
+    border-left: 2px solid #535c6e;
+  }
+
+  .tactical-panel::after {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 2px solid #535c6e;
+    border-right: 2px solid #535c6e;
+  }
+
+  .tactical-panel-accent::before {
+    border-top-color: #e1262d;
+    border-left-color: #e1262d;
+  }
+
+  .tactical-panel-accent::after {
+    border-bottom-color: #e1262d;
+    border-right-color: #e1262d;
+  }
+
+  /* Range input styled for build sliders */
+  .signal-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    background: linear-gradient(to right, #e1262d var(--fill, 0%), #353c4b var(--fill, 0%)) center / 100% 4px no-repeat;
+    cursor: pointer;
+  }
+
+  .signal-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 24px;
+    background: #f2f3f5;
+    border: 2px solid #e1262d;
+    cursor: pointer;
+    transition: transform 140ms ease, background-color 140ms ease;
+  }
+
+  .signal-slider::-webkit-slider-thumb:hover {
+    background: #e1262d;
+    transform: scale(1.08);
+  }
+
+  .signal-slider::-moz-range-thumb {
+    width: 16px;
+    height: 24px;
+    background: #f2f3f5;
+    border: 2px solid #e1262d;
+    border-radius: 0;
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes drawerIn {
+  from {
+    transform: translateX(48px);
+    opacity: 0.4;
+  }
+}
+
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.panel-enter {
+  animation: panelEnter 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+select {
+  line-height: 1.25;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel-enter,
+  .drawer[open] {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

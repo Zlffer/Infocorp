@@ -1,0 +1,32 @@
+{
+  "name": "infocorp-night-city-db",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Веб-орієнтована інформаційна система користувачів комп'ютерної гри Cyberpunk 2077 INFOCORP",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c red,white \"node --watch server/index.js\" \"vite\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js",
+    "images": "node scripts/images.js",
+    "test": "node --test tests/shared.test.js tests/api.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7"
+  }
+}

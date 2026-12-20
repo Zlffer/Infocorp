@@ -1,0 +1,26 @@
+# залежності та збірка
+node_modules/
+dist/
+*.log
+
+# дані користувачів: сервер створить ці файли сам
+server/data/users.json
+server/data/sessions.json
+server/data/progress.json
+
+# налаштування середовища
+.env
+.env.*
+
+# резервні копії та службові теки інструментів
+_backup/
+.agent/
+.agents/
+.gemini/
+.impeccable/
+.claude/
+
+# системні файли
+.DS_Store
+Thumbs.db
+~$*

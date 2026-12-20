@@ -1,0 +1,834 @@
+[
+  {
+    "id": "wpn-malorian",
+    "code": "WPN-01",
+    "name": "Malorian Arms 3516",
+    "nameUa": "Пістолет Джонні Сільвергенда",
+    "manufacturer": "Malorian Arms",
+    "category": "Pistol",
+    "categoryUa": "Пістолет",
+    "techType": "Power",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 184,
+    "attackSpeed": 2.4,
+    "magazine": 10,
+    "reloadTime": 1.6,
+    "critChance": 18,
+    "critDamage": 65,
+    "headshotMult": 150,
+    "armorPen": 25,
+    "recommendedAttr": "cool",
+    "iconicPerk": "Кулі пробивають тонкі укриття при прицілюванні, а швидкий удар ближнього бою випускає струмінь вогню.",
+    "summary": "Іконічний великокаліберний пістолет із високою віддачею та вбудованим термічним викидом у ближньому бою.",
+    "image": "malorian-arms-3516",
+    "aliases": "Малоріан Армс Джонні Сільвергенд пістолет",
+    "lock": {
+      "kind": "quest",
+      "note": "Потрібно пройти побічне завдання Chippin' In. Вбити Грейсона чи відпустити — на пістолет не впливає.",
+      "questId": "qst-chippin-in",
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "quest",
+        "where": "Корабель Ebunike у доках Watson",
+        "note": "Забери в Грейсона після бою.",
+        "questId": "qst-chippin-in"
+      }
+    ]
+  },
+  {
+    "id": "wpn-errata",
+    "code": "WPN-02",
+    "name": "Errata",
+    "nameUa": "Термальна катана Errata",
+    "manufacturer": "Arasaka",
+    "category": "Melee",
+    "categoryUa": "Ближній бій",
+    "techType": "Power",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 248,
+    "attackSpeed": 2.1,
+    "magazine": 0,
+    "reloadTime": 0,
+    "critChance": 22,
+    "critDamage": 85,
+    "headshotMult": 0,
+    "armorPen": 35,
+    "recommendedAttr": "reflexes",
+    "iconicPerk": "Наносить термальну шкоду, гарантовано завдає критичних ударів по ворогах, що горять.",
+    "summary": "Розпечена катана із сильним потенціалом комбо для білдів через Sandevistan та підпал.",
+    "image": "errata",
+    "aliases": "Еррата термальна катана",
+    "lock": {
+      "kind": "quest",
+      "note": "Електростанція відкривається під час Disasterpiece в Акті II. Після завдання туди можна повернутися.",
+      "questId": "qst-disasterpiece",
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "find",
+        "where": "Підвал електростанції Electric Corporation, Santo Domingo",
+        "note": "Катана лежить біля топки.",
+        "questId": "qst-disasterpiece"
+      },
+      {
+        "type": "buy",
+        "where": "Чорний ринок на стадіоні EBM Petrochem, Dogtown",
+        "note": "Запасний варіант для власників Phantom Liberty.",
+        "questId": null
+      }
+    ]
+  },
+  {
+    "id": "wpn-byakko",
+    "code": "WPN-03",
+    "name": "Byakko",
+    "nameUa": "Катана Byakko",
+    "manufacturer": "Arasaka",
+    "category": "Melee",
+    "categoryUa": "Ближній бій",
+    "techType": "Power",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 215,
+    "attackSpeed": 2.6,
+    "magazine": 0,
+    "reloadTime": 0,
+    "critChance": 20,
+    "critDamage": 75,
+    "headshotMult": 0,
+    "armorPen": 20,
+    "recommendedAttr": "reflexes",
+    "iconicPerk": "Дозволяє робити стрибки до цілі та суттєво прискорює швидкість атак після кожного вбивства.",
+    "summary": "Найшвидша катана для агресивного ближнього бою й миттєвої зачистки груп противників.",
+    "image": "byakko",
+    "aliases": "Бьякко Б'якко катана",
+    "lock": {
+      "kind": "none",
+      "note": "Від сюжетних виборів не залежить.",
+      "questId": null,
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "gig",
+        "where": "Вакако Окада, Japantown, Westbrook",
+        "note": "Нагорода за всі контракти фіксерки у Westbrook.",
+        "questId": null
+      }
+    ]
+  },
+  {
+    "id": "wpn-yinlong",
+    "code": "WPN-04",
+    "name": "Yinglong",
+    "nameUa": "Смарт-пістолет-кулемет Yinglong",
+    "manufacturer": "Kang Tao",
+    "category": "SMG",
+    "categoryUa": "Пістолет-кулемет",
+    "techType": "Smart",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 54,
+    "attackSpeed": 10.5,
+    "magazine": 36,
+    "reloadTime": 1.8,
+    "critChance": 16,
+    "critDamage": 60,
+    "headshotMult": 85,
+    "armorPen": 15,
+    "recommendedAttr": "intelligence",
+    "iconicPerk": "Кожен постріл має шанс випустити EMP-імпульс, що вражає ворога і найближчі цілі електрикою.",
+    "summary": "Ідеальна синергія з нетраннером: самонаведення, контроль натовпу та миттєва підтримка швидких хаків.",
+    "image": "yinglong",
+    "aliases": "Їнлун Інлонг смарт",
+    "lock": {
+      "kind": "none",
+      "note": "Від сюжетних виборів не залежить.",
+      "questId": null,
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "craft",
+        "where": "Підозріла активність банди у Wellsprings, Heywood",
+        "note": "Креслення падає з Дензела Краєра, далі зброю треба створити.",
+        "questId": null
+      }
+    ]
+  },
+  {
+    "id": "wpn-guts",
+    "code": "WPN-05",
+    "name": "Guts",
+    "nameUa": "Дробовик Guts (Ребекка)",
+    "manufacturer": "Budget Arms",
+    "category": "Shotgun",
+    "categoryUa": "Дробовик",
+    "techType": "Power",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 412,
+    "attackSpeed": 1.05,
+    "magazine": 8,
+    "reloadTime": 2.9,
+    "critChance": 14,
+    "critDamage": 50,
+    "headshotMult": 110,
+    "armorPen": 30,
+    "recommendedAttr": "body",
+    "iconicPerk": "Масивна віддача та надвисока шкода впритул: буквально відкидає ворогів і зупиняє ривок.",
+    "summary": "Помповий дробовик Ребекки з аніме Edgerunners для агресивного Соло.",
+    "image": "guts",
+    "aliases": "Гатс дробовик Ребекки Edgerunners",
+    "lock": {
+      "kind": "none",
+      "note": "Можна забрати будь-коли в Акті II.",
+      "questId": null,
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "find",
+        "where": "Memorial Park, Corpo Plaza, City Center",
+        "note": "Дробовик захований у кущах біля меморіалу.",
+        "questId": null
+      }
+    ]
+  },
+  {
+    "id": "wpn-overwatch",
+    "code": "WPN-06",
+    "name": "Overwatch",
+    "nameUa": "Глушена снайперська гвинтівка Overwatch",
+    "manufacturer": "Techtronika",
+    "category": "Sniper",
+    "categoryUa": "Снайперська гвинтівка",
+    "techType": "Power",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 465,
+    "attackSpeed": 0.9,
+    "magazine": 4,
+    "reloadTime": 2.4,
+    "critChance": 28,
+    "critDamage": 110,
+    "headshotMult": 250,
+    "armorPen": 45,
+    "recommendedAttr": "cool",
+    "iconicPerk": "Вбудований глушник із нульовим штрафом до шкоди та пришвидшеним перезаряджанням.",
+    "summary": "Єдина великокаліберна снайперка зі штатним глушником, база стелс-снайпера.",
+    "image": "overwatch",
+    "aliases": "Овервотч снайперка Панам",
+    "lock": {
+      "kind": "choice",
+      "note": "Потрібно допомогти Панам урятувати Сола. Якщо відмовитися або затягнути, нагороди не буде.",
+      "questId": "qst-ghost-town",
+      "choiceId": "help-panam-saul",
+      "missable": true
+    },
+    "sources": [
+      {
+        "type": "quest",
+        "where": "Badlands, завдання Riders on the Storm",
+        "note": "Подарунок Панам після порятунку Сола.",
+        "questId": "qst-ghost-town"
+      }
+    ]
+  },
+  {
+    "id": "wpn-widget",
+    "code": "WPN-07",
+    "name": "Widow Maker",
+    "nameUa": "Технологічна гвинтівка Widow Maker",
+    "manufacturer": "Militech",
+    "category": "Rifle",
+    "categoryUa": "Гвинтівка",
+    "techType": "Tech",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 196,
+    "attackSpeed": 2.5,
+    "magazine": 12,
+    "reloadTime": 1.9,
+    "critChance": 24,
+    "critDamage": 75,
+    "headshotMult": 145,
+    "armorPen": 60,
+    "recommendedAttr": "technical",
+    "iconicPerk": "Вистрілює по 2 заряди за раз і накладає отруєння; заряджений постріл пробиває стіни.",
+    "summary": "Збалансована точна гвинтівка Militech, яка розкривається через перки гілки Bolt.",
+    "image": "widow-maker",
+    "aliases": "Відоу Мейкер Неш",
+    "lock": {
+      "kind": "choice",
+      "note": "Погодься поїхати з Панам по Неша. Відмова пропускає бій. Другий шанс дає Queen of the Highway.",
+      "questId": "qst-ghost-town",
+      "choiceId": "hunt-nash",
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "loot",
+        "where": "Схованка Raffen Shiv, Badlands",
+        "note": "Забери з тіла Неша.",
+        "questId": "qst-ghost-town"
+      }
+    ]
+  },
+  {
+    "id": "wpn-order",
+    "code": "WPN-08",
+    "name": "Order",
+    "nameUa": "Електромагнітний дробовик Order",
+    "manufacturer": "Rostović",
+    "category": "Shotgun",
+    "categoryUa": "Дробовик",
+    "techType": "Tech",
+    "iconic": true,
+    "dlc": true,
+    "tier": 5,
+    "damage": 520,
+    "attackSpeed": 0.92,
+    "magazine": 2,
+    "reloadTime": 2.5,
+    "critChance": 18,
+    "critDamage": 70,
+    "headshotMult": 100,
+    "armorPen": 75,
+    "recommendedAttr": "technical",
+    "iconicPerk": "При заряді понад 66% випаровує ціль електричним імпульсом і пробиває важку броню.",
+    "summary": "Одне з найпотужніших рішень проти важких босів та мехів у доповненні Phantom Liberty.",
+    "image": "order",
+    "aliases": "Ордер дробовик Бріка",
+    "lock": {
+      "kind": "none",
+      "note": "Від сюжетних виборів не залежить, але потрібен доступ до Dogtown.",
+      "questId": null,
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "buy",
+        "where": "Чорний ринок на стадіоні EBM Petrochem, Dogtown",
+        "note": "Продає Герольд Лоу. Асортимент змінюється, тож інколи треба зачекати добу.",
+        "questId": null
+      }
+    ]
+  },
+  {
+    "id": "wpn-her-majesty",
+    "code": "WPN-09",
+    "name": "Her Majesty",
+    "nameUa": "Шпигунський пістолет Her Majesty",
+    "manufacturer": "Constitutional Arms",
+    "category": "Pistol",
+    "categoryUa": "Пістолет",
+    "techType": "Power",
+    "iconic": true,
+    "dlc": true,
+    "tier": 5,
+    "damage": 168,
+    "attackSpeed": 2.9,
+    "magazine": 14,
+    "reloadTime": 1.3,
+    "critChance": 26,
+    "critDamage": 90,
+    "headshotMult": 175,
+    "armorPen": 20,
+    "recommendedAttr": "cool",
+    "iconicPerk": "Під час дії Optical Camo кожен постріл у голову гарантовано стає критичним.",
+    "summary": "Тихий пістолет таємного агента FIA для безшумного проходження контрактів.",
+    "image": "her-majesty",
+    "aliases": "Її Величність пістолет Алекс",
+    "lock": {
+      "kind": "quest",
+      "note": "Видається за сюжетом Phantom Liberty, пропустити неможливо.",
+      "questId": "qst-get-it-together",
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "quest",
+        "where": "Бар The Moth, Dogtown",
+        "note": "Алекс віддає пістолет під час підготовки до операції.",
+        "questId": "qst-get-it-together"
+      }
+    ]
+  },
+  {
+    "id": "wpn-skippy",
+    "code": "WPN-10",
+    "name": "Skippy",
+    "nameUa": "Розумний пістолет Skippy (ШІ)",
+    "manufacturer": "Arasaka",
+    "category": "Pistol",
+    "categoryUa": "Пістолет",
+    "techType": "Smart",
+    "iconic": true,
+    "dlc": false,
+    "tier": 4,
+    "damage": 92,
+    "attackSpeed": 3.4,
+    "magazine": 30,
+    "reloadTime": 1.7,
+    "critChance": 15,
+    "critDamage": 55,
+    "headshotMult": 125,
+    "armorPen": 10,
+    "recommendedAttr": "intelligence",
+    "iconicPerk": "Вбудований ШІ з двома режимами: автоматичне наведення в голову або по ногах.",
+    "summary": "Культовий смарт-пістолет зі штучним інтелектом та динамічним перемиканням режимів.",
+    "image": "skippy",
+    "aliases": "Скіппі пістолет що розмовляє",
+    "lock": {
+      "kind": "quest",
+      "note": "Запускає власне побічне завдання Machine Gun.",
+      "questId": "qst-machine-gun",
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "find",
+        "where": "Провулок у Vista del Rey, Heywood",
+        "note": "Пістолет лежить біля тіла на коробках і сам заговорить до Ві.",
+        "questId": "qst-machine-gun"
+      }
+    ]
+  },
+  {
+    "id": "wpn-erebus",
+    "code": "WPN-11",
+    "name": "Erebus",
+    "nameUa": "Чорностінний ПП Erebus",
+    "manufacturer": "Militech / Cynosure",
+    "category": "SMG",
+    "categoryUa": "Пістолет-кулемет",
+    "techType": "Power",
+    "iconic": true,
+    "dlc": true,
+    "tier": 5,
+    "damage": 66,
+    "attackSpeed": 11.2,
+    "magazine": 50,
+    "reloadTime": 2.0,
+    "critChance": 20,
+    "critDamage": 80,
+    "headshotMult": 100,
+    "armorPen": 40,
+    "recommendedAttr": "reflexes",
+    "iconicPerk": "Насичений фрагментом Blackwall: добиває поранених ворогів смертоносним кібер-ефектом.",
+    "summary": "Заборонена прототипна зброя з ШІ із-за Чорної Стіни, темна вершина арсеналу 2.0.",
+    "image": "erebus",
+    "aliases": "Еребус чорна стіна Blackwall",
+    "lock": {
+      "kind": "choice",
+      "note": "Лише на шляху Соломона Ріда. Якщо підтримати Сонгбьорд у Firestarter, креслення буде недоступне.",
+      "questId": "qst-firestarter",
+      "choiceId": "side-reed",
+      "missable": true
+    },
+    "sources": [
+      {
+        "type": "craft",
+        "where": "Комплекс Cynosure, завдання Somewhat Damaged",
+        "note": "Двері до креслення потребують Техніки 20. Компонент віддай Йоко: його вистачить або на Erebus, або на кібердеку Militech Canto.",
+        "questId": "qst-somewhat-damaged"
+      }
+    ]
+  },
+  {
+    "id": "wpn-ba-xing-chong",
+    "code": "WPN-12",
+    "name": "Ba Xing Chong",
+    "nameUa": "Смарт-дробовик Ba Xing Chong",
+    "manufacturer": "Kang Tao",
+    "category": "Shotgun",
+    "categoryUa": "Дробовик",
+    "techType": "Smart",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 395,
+    "attackSpeed": 1.35,
+    "magazine": 4,
+    "reloadTime": 2.2,
+    "critChance": 18,
+    "critDamage": 65,
+    "headshotMult": 80,
+    "armorPen": 35,
+    "recommendedAttr": "intelligence",
+    "iconicPerk": "Вистрілює залп із 8 самонавідних мікроракет, які вибухають при контакті з ціллю.",
+    "summary": "Бос-рівень руйнування: дробовик Смешера для фінальної зачистки Найт-Сіті.",
+    "image": "ba-xing-chong",
+    "aliases": "Ба Сін Чон дробовик Смешера",
+    "lock": {
+      "kind": "ending",
+      "note": "Спершу пройди фінал і переможи Адама Смешера, потім повернись у світ після титрів.",
+      "questId": "qst-nocturne",
+      "choiceId": null,
+      "missable": true
+    },
+    "sources": [
+      {
+        "type": "craft",
+        "where": "Сховище Адама Смешера на кораблі Ebunike, Watson",
+        "note": "Усередині лежить креслення. Може знадобитися токен доступу з тіла Смешера.",
+        "questId": null
+      }
+    ]
+  },
+  {
+    "id": "wpn-divide-we-stand",
+    "code": "WPN-13",
+    "name": "Divided We Stand",
+    "nameUa": "Розумна гвинтівка Divided We Stand",
+    "manufacturer": "Nokota Manufacturing",
+    "category": "Rifle",
+    "categoryUa": "Гвинтівка",
+    "techType": "Smart",
+    "iconic": true,
+    "dlc": false,
+    "tier": 4,
+    "damage": 62,
+    "attackSpeed": 8.4,
+    "magazine": 30,
+    "reloadTime": 1.9,
+    "critChance": 14,
+    "critDamage": 50,
+    "headshotMult": 95,
+    "armorPen": 15,
+    "recommendedAttr": "intelligence",
+    "iconicPerk": "Наводиться одночасно на 5 цілей і залишає хімічну хмару отрути на влучаннях.",
+    "summary": "Ефективна штурмова смарт-гвинтівка для швидкого ураження кількох цілей.",
+    "image": "divided-we-stand",
+    "aliases": "Дівайдед Ві Стенд гвинтівка 6th Street",
+    "lock": {
+      "kind": "quest",
+      "note": "Потрібно перемогти в змаганні зі стрільби.",
+      "questId": "qst-stadium-love",
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "quest",
+        "where": "Вечірка 6th Street, Rancho Coronado",
+        "note": "Приз за перше місце у Stadium Love.",
+        "questId": "qst-stadium-love"
+      }
+    ]
+  },
+  {
+    "id": "wpn-shingen-mk5",
+    "code": "WPN-14",
+    "name": "Prototype: Shingen Mark V",
+    "nameUa": "Прототип Shingen Mark V",
+    "manufacturer": "Arasaka",
+    "category": "SMG",
+    "categoryUa": "Пістолет-кулемет",
+    "techType": "Smart",
+    "iconic": true,
+    "dlc": false,
+    "tier": 5,
+    "damage": 58,
+    "attackSpeed": 9.6,
+    "magazine": 30,
+    "reloadTime": 1.8,
+    "critChance": 17,
+    "critDamage": 60,
+    "headshotMult": 90,
+    "armorPen": 25,
+    "recommendedAttr": "intelligence",
+    "iconicPerk": "Розривні кулі з підпалом та фіксація одразу до трьох ворожих цілей.",
+    "summary": "Фірмова розробка Arasaka із високою стабільністю й вибуховим ефектом.",
+    "image": "prototype-shingen-mark-v",
+    "aliases": "Шінген Марк 5 прототип",
+    "lock": {
+      "kind": "none",
+      "note": "Контейнер стоїть поза територією місії, тому повернутися можна й пізніше.",
+      "questId": null,
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "find",
+        "where": "Біля Arasaka Industrial Park, Arroyo, Santo Domingo",
+        "note": "Замінований контейнер № 667 на причепі. Зручно забрати під час Gimme Danger.",
+        "questId": "qst-gimme-danger"
+      }
+    ]
+  },
+  {
+    "id": "wpn-db2-satara",
+    "code": "WPN-15",
+    "name": "DB-2 Satara",
+    "nameUa": "Двостволка DB-2 Satara",
+    "manufacturer": "Rostović",
+    "category": "Shotgun",
+    "categoryUa": "Дробовик",
+    "techType": "Tech",
+    "iconic": false,
+    "tier": 4,
+    "damage": 330,
+    "attackSpeed": 1.25,
+    "magazine": 2,
+    "reloadTime": 1.9,
+    "critChance": 14,
+    "critDamage": 50,
+    "headshotMult": 95,
+    "armorPen": 55,
+    "recommendedAttr": "technical",
+    "iconicPerk": "Стандартна Tech-модель: ідеально працює з перками Bolt і пробиттям укриттів.",
+    "summary": "Надійна базова технологічна двостволка, яку легко адаптувати модами.",
+    "image": "db-2-satara",
+    "aliases": "Сатара двостволка",
+    "lock": {
+      "kind": "none",
+      "note": "Звичайна зброя без сюжетних умов.",
+      "questId": null,
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "buy",
+        "where": "2nd Amendment, Iron & Lead, Straight Shooters та інші зброярі",
+        "note": "Якщо немає у продажу, пропусти 24 години.",
+        "questId": null
+      },
+      {
+        "type": "loot",
+        "where": "Здобич із ворогів",
+        "note": "",
+        "questId": null
+      }
+    ],
+    "dlc": false
+  },
+  {
+    "id": "wpn-kyubi",
+    "code": "WPN-16",
+    "name": "Kyubi",
+    "nameUa": "Напівавтоматична гвинтівка Kyubi",
+    "manufacturer": "Tsunami Defense",
+    "category": "Rifle",
+    "categoryUa": "Гвинтівка",
+    "techType": "Power",
+    "iconic": false,
+    "tier": 4,
+    "damage": 118,
+    "attackSpeed": 4.2,
+    "magazine": 20,
+    "reloadTime": 1.7,
+    "critChance": 16,
+    "critDamage": 55,
+    "headshotMult": 140,
+    "armorPen": 25,
+    "recommendedAttr": "reflexes",
+    "iconicPerk": "Підтримує глушник та приціли середньої дистанції без втрати темпу.",
+    "summary": "Універсальна гвинтівка з мінімальною віддачею для точних пострілів у голову.",
+    "image": "kyubi",
+    "aliases": "Кюбі гвинтівка",
+    "lock": {
+      "kind": "none",
+      "note": "Звичайна зброя без сюжетних умов.",
+      "questId": null,
+      "choiceId": null,
+      "missable": false
+    },
+    "sources": [
+      {
+        "type": "buy",
+        "where": "Зброярні Japantown (Westbrook) і Wellsprings (Heywood)",
+        "note": "Якщо немає у продажу, пропусти 24 години.",
+        "questId": null
+      }
+    ],
+    "dlc": false
+  },
+  {
+    "id": "wpn-satori",
+    "code": "WPN-17",
+    "dlc": false,
+    "iconic": true,
+    "name": "Satori",
+    "nameUa": "Катана Сабуро Satori",
+    "manufacturer": "Arasaka",
+    "category": "Melee",
+    "categoryUa": "Ближній бій",
+    "techType": "Power",
+    "tier": 5,
+    "damage": 205,
+    "attackSpeed": 2.3,
+    "magazine": 0,
+    "reloadTime": 0,
+    "critChance": 24,
+    "critDamage": 120,
+    "headshotMult": 0,
+    "armorPen": 20,
+    "recommendedAttr": "reflexes",
+    "iconicPerk": "Різко збільшує критичну шкоду, тому найкраще працює з білдами на високий шанс криту.",
+    "summary": "Катана Сабуро Арасаки. Її можна забрати лише під час пограбування Konpeki Plaza.",
+    "image": "satori",
+    "aliases": "Саторі катана Сабуро",
+    "lock": {
+      "kind": "quest",
+      "note": "Доступна лише під час The Heist. Коли втечеш із готелю, повернутися вже не можна.",
+      "questId": "qst-the-heist",
+      "choiceId": null,
+      "missable": true
+    },
+    "sources": [
+      {
+        "type": "find",
+        "where": "Дах Konpeki Plaza",
+        "note": "Після смерті Сабуро піднімися сходами до посадкового майданчика й забери катану з його AV.",
+        "questId": "qst-the-heist"
+      }
+    ]
+  },
+  {
+    "id": "wpn-chaos",
+    "code": "WPN-18",
+    "dlc": false,
+    "iconic": true,
+    "name": "Chaos",
+    "nameUa": "Tech-пістолет Ройса Chaos",
+    "manufacturer": "Arasaka",
+    "category": "Pistol",
+    "categoryUa": "Пістолет",
+    "techType": "Tech",
+    "tier": 5,
+    "damage": 148,
+    "attackSpeed": 2.8,
+    "magazine": 12,
+    "reloadTime": 1.6,
+    "critChance": 20,
+    "critDamage": 70,
+    "headshotMult": 150,
+    "armorPen": 40,
+    "recommendedAttr": "technical",
+    "iconicPerk": "Після кожного перезаряджання випадково змінює тип шкоди, шанс криту й шанс накласти ефект.",
+    "summary": "Особиста зброя Ройса з Maelstrom. Падає з нього, якщо угода на All Foods закінчиться боєм.",
+    "image": "chaos",
+    "aliases": "Хаос пістолет Ройса",
+    "lock": {
+      "kind": "choice",
+      "note": "Падає з Ройса, тільки якщо ви з ним воюєте. Тоді Doom Doom стане недоступним.",
+      "questId": "qst-the-pickup",
+      "choiceId": "fight-royce",
+      "missable": true
+    },
+    "sources": [
+      {
+        "type": "loot",
+        "where": "All Foods, Watson",
+        "note": "Забери з тіла Ройса.",
+        "questId": "qst-the-pickup"
+      }
+    ]
+  },
+  {
+    "id": "wpn-doom-doom",
+    "code": "WPN-19",
+    "dlc": false,
+    "iconic": true,
+    "name": "Doom Doom",
+    "nameUa": "Револьвер Дам-Дама Doom Doom",
+    "manufacturer": "Darra Polytechnic",
+    "category": "Revolver",
+    "categoryUa": "Револьвер",
+    "techType": "Power",
+    "tier": 5,
+    "damage": 236,
+    "attackSpeed": 1.5,
+    "magazine": 8,
+    "reloadTime": 2.4,
+    "critChance": 16,
+    "critDamage": 70,
+    "headshotMult": 160,
+    "armorPen": 30,
+    "recommendedAttr": "cool",
+    "iconicPerk": "Випускає кілька куль за один постріл і частіше відриває кінцівки.",
+    "summary": "Важкий револьвер на базі DR5 Nova. Отримати його можна, тільки якщо Дам-Дам пережив The Pickup.",
+    "image": "doom-doom",
+    "aliases": "Дум Дум револьвер Дам-Дама",
+    "lock": {
+      "kind": "choice",
+      "note": "Дам-Дам має пережити The Pickup, тому домовляйся з Maelstrom мирно. Тоді не отримаєш Chaos.",
+      "questId": "qst-the-pickup",
+      "choiceId": "clean-chip",
+      "missable": true
+    },
+    "sources": [
+      {
+        "type": "loot",
+        "where": "Клуб Totentanz, Watson",
+        "note": "Забери з Дам-Дама під час Second Conflict.",
+        "questId": "qst-second-conflict"
+      }
+    ]
+  },
+  {
+    "id": "wpn-la-chingona-dorada",
+    "code": "WPN-20",
+    "dlc": false,
+    "iconic": true,
+    "name": "La Chingona Dorada",
+    "nameUa": "Золотий пістолет Джекі",
+    "manufacturer": "Tsunami Defense",
+    "category": "Pistol",
+    "categoryUa": "Пістолет",
+    "techType": "Power",
+    "tier": 5,
+    "damage": 132,
+    "attackSpeed": 3.6,
+    "magazine": 12,
+    "reloadTime": 1.4,
+    "critChance": 20,
+    "critDamage": 65,
+    "headshotMult": 150,
+    "armorPen": 15,
+    "recommendedAttr": "cool",
+    "iconicPerk": "Іменна пара пістолетів на базі Tsunami Nue зі швидшим темпом стрільби.",
+    "summary": "Пам'ять про Джекі Веллса. Доступна після прощання з ним у завданні «Heroes».",
+    "image": "la-chingona-dorada",
+    "aliases": "Чінгона Дорада пістолети Джекі Веллса",
+    "lock": {
+      "kind": "choice",
+      "note": "Відправ тіло Джекі родині або залиш у машині. Після відправлення до Віктора завдання Heroes не почнеться.",
+      "questId": "qst-the-heist",
+      "choiceId": "body-family",
+      "missable": true
+    },
+    "sources": [
+      {
+        "type": "find",
+        "where": "El Coyote Cojo, Heywood",
+        "note": "Пістолети лежать на столі з дарами. Інколи треба зачекати добу після Heroes.",
+        "questId": "qst-the-heist"
+      }
+    ]
+  }
+]

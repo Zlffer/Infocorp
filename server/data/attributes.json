@@ -1,0 +1,107 @@
+[
+  {
+    "id": "body",
+    "code": "ATTR-BDY",
+    "name": "Body",
+    "nameUa": "Тіло",
+    "accent": "#E1262D",
+    "focus": "Дробовики, кулемети, виживання, ближній бій без лез",
+    "summary": "Відповідає за запас здоров'я, відновлення, ближній силовий бій та ефективність важкої зброї.",
+    "milestones": [
+      { "level": 4, "title": "Painkiller", "desc": "Відкриває повільну регенерацію HP у бою." },
+      { "level": 9, "title": "Wrecking Ball", "desc": "Силові прориви, краще керування дробовиками й LMG." },
+      { "level": 15, "title": "Adrenaline Rush", "desc": "Механіка тимчасового щита Adrenaline під час активації аптечок." },
+      { "level": 20, "title": "Rip and Tear", "desc": "Піковий бонус добивань і шкоди з важкої зброї." }
+    ],
+    "perks": [
+      { "id": "pk-bloodlust", "name": "Bloodlust", "nameUa": "Жага бою", "requiredLevel": 4, "perkCost": 1, "tier": "Rookie", "effect": "Зменшує шкоду по Ві в ближньому бою під час руху." },
+      { "id": "pk-die-die-die", "name": "Die! Die! Die!", "nameUa": "Здохни! Здохни!", "requiredLevel": 9, "perkCost": 2, "tier": "Pro", "effect": "Підвищує темп стрільби та зменшує віддачу при низькому запасі здоров'я." },
+      { "id": "pk-adrenaline", "name": "Adrenaline Rush", "nameUa": "Викид адреналіну", "requiredLevel": 15, "perkCost": 2, "tier": "Master", "effect": "Лікування надає тимчасовий енергетичний бар'єр поверх HP." },
+      { "id": "pk-rip-and-tear", "name": "Rip and Tear", "nameUa": "Рви і шматуй", "requiredLevel": 20, "perkCost": 3, "tier": "Apex", "effect": "+100% шкоди наступного пострілу дробовика після швидкої атаки." }
+    ]
+  },
+  {
+    "id": "reflexes",
+    "code": "ATTR-REF",
+    "name": "Reflexes",
+    "nameUa": "Рефлекси",
+    "accent": "#F23A42",
+    "focus": "Катани, пістолети-кулемети, штурмові гвинтівки, мобільність",
+    "summary": "Ключовий атрибут мобільності: ривки у повітрі, відбиття куль катаною та максимальна синергія з Sandevistan.",
+    "milestones": [
+      { "level": 4, "title": "Slippery", "desc": "Ворогам складніше поцілити під час спринту та ривка." },
+      { "level": 9, "title": "Dash", "desc": "Відкриває тактичний ривок замість стандартного ухилення." },
+      { "level": 15, "title": "Air Dash", "desc": "Подвійний маневр у повітрі для миттєвої зміни позиції." },
+      { "level": 20, "title": "Tailwind", "desc": "Автоматичне відновлення витривалості під час Air Dash." }
+    ],
+    "perks": [
+      { "id": "pk-dash", "name": "Dash", "nameUa": "Ривок", "requiredLevel": 9, "perkCost": 2, "tier": "Pro", "effect": "Миттєве переміщення на коротку дистанцію з низькою витратою стаміни." },
+      { "id": "pk-deflect", "name": "Bullet Deflect", "nameUa": "Відбиття куль", "requiredLevel": 9, "perkCost": 2, "tier": "Pro", "effect": "Катана здатна блокувати та відбивати кулі назад у стрільця." },
+      { "id": "pk-air-dash", "name": "Air Dash", "nameUa": "Повітряний ривок", "requiredLevel": 15, "perkCost": 2, "tier": "Master", "effect": "Дозволяє здійснювати ривок прямо під час стрибка." },
+      { "id": "pk-slaughterhouse", "name": "Slaughterhouse", "nameUa": "М'ясорубка", "requiredLevel": 20, "perkCost": 3, "tier": "Apex", "effect": "Усі атаки лезом завдають кровотечу та полегшують добивання." }
+    ]
+  },
+  {
+    "id": "technical",
+    "code": "ATTR-TEC",
+    "name": "Technical Ability",
+    "nameUa": "Техніка",
+    "accent": "#4DA8C7",
+    "focus": "Кіберімпланти, Tech-зброя, гранати, броня",
+    "summary": "Збільшує ліміт місткості кіберімплантів (Cyberware Capacity), підсилює броню й відкриває режим Bolt для Tech-зброї.",
+    "milestones": [
+      { "level": 4, "title": "Glutton for War", "desc": "Швидше перезаряджання бойових лікувальних зарядів." },
+      { "level": 9, "title": "License to Chrome", "desc": "+10% до всіх показників кіберімплантів та новий слот Skeleton." },
+      { "level": 15, "title": "Bolt", "desc": "Влучний випуск повністю зарядженого Tech-пострілу з пробиттям і дугою." },
+      { "level": 20, "title": "Edgerunner", "desc": "Дозволяє перевищити ліміт кібермісткості ціною частини HP з шансом Fury." }
+    ],
+    "perks": [
+      { "id": "pk-license", "name": "License to Chrome", "nameUa": "Ліцензія на хром", "requiredLevel": 9, "perkCost": 2, "tier": "Pro", "effect": "Розблоковує додатковий слот імплантів та +40 броні." },
+      { "id": "pk-pyromania", "name": "Pyromania", "nameUa": "Піроманія", "requiredLevel": 9, "perkCost": 1, "tier": "Pro", "effect": "Стаки вибухової шкоди прискорюють відновлення гранат." },
+      { "id": "pk-bolt", "name": "Bolt", "nameUa": "Розряд Bolt", "requiredLevel": 15, "perkCost": 2, "tier": "Master", "effect": "Ідеальний таймінг заряду Tech-зброї завдає +30% електричної шкоди." },
+      { "id": "pk-edgerunner", "name": "Edgerunner", "nameUa": "Крайній хром", "requiredLevel": 20, "perkCost": 3, "tier": "Apex", "effect": "+50 місткості імплантів і шанс впасти у стан люті після вбивства." }
+    ]
+  },
+  {
+    "id": "intelligence",
+    "code": "ATTR-INT",
+    "name": "Intelligence",
+    "nameUa": "Інтелект",
+    "accent": "#7B8CDE",
+    "focus": "Нетраннінг, швидкі хаки, RAM, Smart-зброя",
+    "summary": "Основа стилю Netrunner: черга швидких хаків, режим Overclock (витрата HP замість RAM) і самонавідна Smart-зброя.",
+    "milestones": [
+      { "level": 4, "title": "Optimization", "desc": "Знижує вартість хаків і пришвидшує регенерацію RAM." },
+      { "level": 9, "title": "Embedded Exploit", "desc": "+60% шкоди швидких хаків по цілях під контролем." },
+      { "level": 15, "title": "Overclock", "desc": "Дозволяє завантажувати хаки за рахунок запасу здоров'я." },
+      { "level": 20, "title": "Queue Mastery", "desc": "Останній хак у повній черзі коштує на 50% менше RAM." }
+    ],
+    "perks": [
+      { "id": "pk-exploit", "name": "Embedded Exploit", "nameUa": "Вбудований експлойт", "requiredLevel": 9, "perkCost": 1, "tier": "Pro", "effect": "Комбінація контрольного хаку + бойового значно підвищує урон." },
+      { "id": "pk-overclock", "name": "Overclock", "nameUa": "Розгін (Overclock)", "requiredLevel": 15, "perkCost": 2, "tier": "Master", "effect": "Активний режим, що компенсує дефіцит RAM здоров'ям." },
+      { "id": "pk-smart-synergy", "name": "Smart Synergy", "nameUa": "Синергія смарт-зброї", "requiredLevel": 15, "perkCost": 2, "tier": "Master", "effect": "Прискорює наведення Smart-зброї під час активного Overclock." },
+      { "id": "pk-queue-mastery", "name": "Queue Mastery", "nameUa": "Майстер черги", "requiredLevel": 20, "perkCost": 3, "tier": "Apex", "effect": "Четвертий слот у черзі завантаження швидких хаків." }
+    ]
+  },
+  {
+    "id": "cool",
+    "code": "ATTR-COL",
+    "name": "Cool",
+    "nameUa": "Холоднокровність",
+    "accent": "#D4A843",
+    "focus": "Пістолети, снайперські гвинтівки, стелс, метальні ножі",
+    "summary": "Посилює критичні влучання в голову, сповільнення часу при прицілюванні Focus та безшумні нейтралізації.",
+    "milestones": [
+      { "level": 4, "title": "Feline Footwork", "desc": "+15% швидкості руху у присяді та підвищене ухилення." },
+      { "level": 9, "title": "Focus", "desc": "Короткочасний режим точності з нульовою витратою витривалості." },
+      { "level": 15, "title": "Deadeye", "desc": "Неперервна точність без штрафу від розкиду для пістолетів і снайперок." },
+      { "level": 20, "title": "Nerves of Tungsten-Steel", "desc": "Усі влучання в голову при активному Deadeye стають гарантованим критом." }
+    ],
+    "perks": [
+      { "id": "pk-gag-order", "name": "Gag Order", "nameUa": "Тихий наказ", "requiredLevel": 4, "perkCost": 1, "tier": "Rookie", "effect": "Зупиняє тривогу, якщо швидко добити ворога, що помітив Ві." },
+      { "id": "pk-focus", "name": "Focus", "nameUa": "Концентрація", "requiredLevel": 9, "perkCost": 2, "tier": "Pro", "effect": "Утримує приціл стабільним та підсилює шкоду у голову." },
+      { "id": "pk-deadeye", "name": "Deadeye", "nameUa": "Мертве око", "requiredLevel": 15, "perkCost": 2, "tier": "Master", "effect": "+20% шкоди від хедшотів за високого рівня витривалості." },
+      { "id": "pk-tungsten", "name": "Nerves of Tungsten-Steel", "nameUa": "Нерви з вольфраму", "requiredLevel": 20, "perkCost": 3, "tier": "Apex", "effect": "Гарантовані критичні влучання в голову на активному Deadeye." }
+    ]
+  }
+]

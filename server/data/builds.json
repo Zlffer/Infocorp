@@ -1,0 +1,233 @@
+[
+  {
+    "id": "bld-arasaka-blade",
+    "name": "Тінь Arasaka (Katana)",
+    "role": "Соло-асасин",
+    "preset": true,
+    "operatingSystem": "Sandevistan",
+    "playstyle": "Надшвидкий ближній бій через Sandevistan Apogee, Air Dash та термальні крит-комбо катани Errata.",
+    "attributes": {
+      "body": 15,
+      "reflexes": 20,
+      "technical": 20,
+      "intelligence": 3,
+      "cool": 15
+    },
+    "perks": [
+      "pk-adrenaline",
+      "pk-dash",
+      "pk-air-dash",
+      "pk-deflect",
+      "pk-slaughterhouse",
+      "pk-license",
+      "pk-edgerunner",
+      "pk-focus"
+    ],
+    "weaponIds": [
+      "wpn-errata",
+      "wpn-byakko",
+      "wpn-her-majesty"
+    ],
+    "dlcRequired": true,
+    "updatedAt": "2026-12-01T10:00:00.000Z",
+    "level": 60,
+    "skillPoints": 21
+  },
+  {
+    "id": "bld-netrunner",
+    "name": "Привид Мережі (Netrunner)",
+    "role": "Нетраннер",
+    "preset": true,
+    "operatingSystem": "Cyberdeck",
+    "playstyle": "Контроль поля бою чергами швидких хаків і Overclock, а Yinglong добиває ослаблених.",
+    "attributes": {
+      "body": 15,
+      "reflexes": 15,
+      "technical": 18,
+      "intelligence": 20,
+      "cool": 10
+    },
+    "perks": [
+      "pk-adrenaline",
+      "pk-dash",
+      "pk-license",
+      "pk-exploit",
+      "pk-overclock",
+      "pk-smart-synergy",
+      "pk-queue-mastery"
+    ],
+    "weaponIds": [
+      "wpn-yinlong",
+      "wpn-shingen-mk5",
+      "wpn-ba-xing-chong"
+    ],
+    "dlcRequired": false,
+    "updatedAt": "2026-12-02T12:00:00.000Z",
+    "level": 60,
+    "skillPoints": 21
+  },
+  {
+    "id": "bld-tech-bruiser",
+    "name": "Залізний Інженер (Tech)",
+    "role": "Важкий штурмовик",
+    "preset": true,
+    "operatingSystem": "Berserk",
+    "playstyle": "Пробиття будь-яких укриттів і броні зарядженим вогнем дробовика Order та гвинтівки Widow Maker.",
+    "attributes": {
+      "body": 20,
+      "reflexes": 9,
+      "technical": 20,
+      "intelligence": 3,
+      "cool": 15
+    },
+    "perks": [
+      "pk-adrenaline",
+      "pk-die-die-die",
+      "pk-rip-and-tear",
+      "pk-license",
+      "pk-bolt",
+      "pk-edgerunner",
+      "pk-deadeye"
+    ],
+    "weaponIds": [
+      "wpn-order",
+      "wpn-widget",
+      "wpn-guts"
+    ],
+    "dlcRequired": true,
+    "updatedAt": "2026-12-03T15:30:00.000Z",
+    "level": 60,
+    "skillPoints": 21
+  },
+  {
+    "id": "bld-gunslinger",
+    "name": "Стрілець Afterlife (Pistols)",
+    "role": "Ганслінгер",
+    "preset": true,
+    "operatingSystem": "Sandevistan",
+    "playstyle": "Точні постріли в голову з трьох іменних пістолетів, Focus і швидкий відхід ривком.",
+    "attributes": {
+      "body": 15,
+      "reflexes": 15,
+      "technical": 15,
+      "intelligence": 3,
+      "cool": 20
+    },
+    "perks": [
+      "pk-adrenaline",
+      "pk-dash",
+      "pk-air-dash",
+      "pk-license",
+      "pk-focus",
+      "pk-deadeye",
+      "pk-tungsten"
+    ],
+    "weaponIds": [
+      "wpn-malorian",
+      "wpn-doom-doom",
+      "wpn-la-chingona-dorada"
+    ],
+    "dlcRequired": false,
+    "updatedAt": "2026-12-20T12:00:00.000Z",
+    "level": 60,
+    "skillPoints": 21
+  },
+  {
+    "id": "bld-ghost-sniper",
+    "name": "Тихий снайпер (Stealth)",
+    "role": "Ліквідатор",
+    "preset": true,
+    "operatingSystem": "Sandevistan",
+    "playstyle": "Одна куля з глушником на відстані, катана Satori для тих, хто підійшов надто близько.",
+    "attributes": {
+      "body": 9,
+      "reflexes": 20,
+      "technical": 15,
+      "intelligence": 3,
+      "cool": 20
+    },
+    "perks": [
+      "pk-dash",
+      "pk-air-dash",
+      "pk-slaughterhouse",
+      "pk-license",
+      "pk-gag-order",
+      "pk-focus",
+      "pk-deadeye"
+    ],
+    "weaponIds": [
+      "wpn-overwatch",
+      "wpn-satori",
+      "wpn-her-majesty"
+    ],
+    "dlcRequired": true,
+    "updatedAt": "2026-12-20T12:00:00.000Z",
+    "level": 60,
+    "skillPoints": 21
+  },
+  {
+    "id": "bld-dogtown-assault",
+    "name": "Штурмовик Dogtown (SMG)",
+    "role": "Штурмовик",
+    "preset": true,
+    "operatingSystem": "Sandevistan",
+    "playstyle": "Постійний рух і щільний вогонь: Erebus добиває поранених, а Divided We Stand тримає кілька цілей.",
+    "attributes": {
+      "body": 15,
+      "reflexes": 20,
+      "technical": 18,
+      "intelligence": 9,
+      "cool": 9
+    },
+    "perks": [
+      "pk-die-die-die",
+      "pk-adrenaline",
+      "pk-dash",
+      "pk-air-dash",
+      "pk-license",
+      "pk-exploit"
+    ],
+    "weaponIds": [
+      "wpn-erebus",
+      "wpn-kyubi",
+      "wpn-divide-we-stand"
+    ],
+    "dlcRequired": true,
+    "updatedAt": "2026-12-20T12:00:00.000Z",
+    "level": 60,
+    "skillPoints": 21
+  },
+  {
+    "id": "bld-tech-hacker",
+    "name": "Технар-хакер (Tech + Smart)",
+    "role": "Технік",
+    "preset": true,
+    "operatingSystem": "Cyberdeck",
+    "playstyle": "Хаки відкривають ціль, заряджені постріли пробивають укриття, а Skippy дозбирує решту.",
+    "attributes": {
+      "body": 9,
+      "reflexes": 9,
+      "technical": 20,
+      "intelligence": 15,
+      "cool": 15
+    },
+    "perks": [
+      "pk-license",
+      "pk-bolt",
+      "pk-edgerunner",
+      "pk-exploit",
+      "pk-overclock",
+      "pk-smart-synergy",
+      "pk-focus"
+    ],
+    "weaponIds": [
+      "wpn-chaos",
+      "wpn-db2-satara",
+      "wpn-skippy"
+    ],
+    "dlcRequired": false,
+    "updatedAt": "2026-12-20T12:00:00.000Z",
+    "level": 60,
+    "skillPoints": 21
+  }
+]
