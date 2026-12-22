@@ -19,6 +19,16 @@ test('пошук знаходить зброю попри пропущену л�
 test('випадковий набір літер нічого не знаходить', () => {
   assert.equal(searchByTrigrams(weapons, 'щщщхх', SEARCH_FIELDS.weapons).length, 0);
 });
+test('пошук знаходить зброю за категорією', () => {
+  const found = searchByTrigrams(weapons, 'дробовик', SEARCH_FIELDS.weapons);
+  assert.ok(found.length > 0 && found.every((w) => w.categoryUa === 'Дробовик'));
+});
+test('слова з опису та виробника не дають збігу', () => {
+  // Arasaka трапляється в описах і серед виробників, але не в назвах чи категоріях зброї.
+  const inName = (w) => /arasaka/i.test(`${w.name} ${w.nameUa} ${w.aliases || ''}`);
+  assert.ok(weapons.some((w) => /arasaka/i.test(`${w.manufacturer} ${w.summary}`) && !inName(w)));
+  assert.ok(searchByTrigrams(weapons, 'arasaka', SEARCH_FIELDS.weapons).every(inName));
+});
 test('запас очок відповідає рівню персонажа', () => {
   assert.equal(attributeBudget(1), 22);
   assert.equal(attributeBudget(60), 81);

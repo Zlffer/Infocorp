@@ -19,6 +19,7 @@ _backup/
 .gemini/
 .impeccable/
 .claude/
+docs/
 
 # системні файли
 .DS_Store

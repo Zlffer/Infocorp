@@ -1,11 +1,12 @@
 /**
  * Пошук трійками (триграмами).
  * Кожне слово ділиться на тріади з 3 сусідніх літер: «катана» → кат, ата, тан, ана.
- * Далі рахуємо, яка частка тріад запиту трапляється в назві або описі.
+ * Далі рахуємо, яка частка тріад запиту трапляється в назві або категорії запису.
+ * Описи, виробник, локації тощо в пошуку не беруть участі.
  * Модуль спільний для сервера й клієнта, тому результати завжди однакові.
  */
 export const NAME_THRESHOLD = 0.34;
-export const TEXT_THRESHOLD = 0.75;
+export const CATEGORY_THRESHOLD = 0.75;
 
 export function normalizeText(text = '') {
   return String(text)
@@ -36,26 +37,27 @@ function overlap(queryGrams, text) {
   return queryGrams.filter((g) => target.has(g) || (g.length < 3 && words.some((w) => w.startsWith(g))));
 }
 
-/** Порівнює запит із назвою (важливіша) та рештою тексту. */
-export function trigramMatch(query, { name = '', text = '' }) {
+/** Порівнює запит із назвою (важливіша) та категорією запису. */
+export function trigramMatch(query, { name = '', category = '' }) {
   const norm = normalizeText(query);
   const queryGrams = buildTrigrams(norm);
   if (queryGrams.length === 0) return { matched: true, percent: 100, queryGrams, matchedGrams: [] };
 
   const inName = overlap(queryGrams, name);
-  const inText = overlap(queryGrams, text);
+  const inCategory = overlap(queryGrams, category);
   const nameRatio = inName.length / queryGrams.length;
-  const textRatio = inText.length / queryGrams.length;
-  const exact = normalizeText(name).includes(norm) || normalizeText(text).includes(norm);
+  const categoryRatio = inCategory.length / queryGrams.length;
+  const exactName = normalizeText(name).includes(norm);
+  const exact = exactName || normalizeText(category).includes(norm);
 
-  const matched = exact || nameRatio >= NAME_THRESHOLD || textRatio >= TEXT_THRESHOLD;
-  const matchedGrams = nameRatio >= textRatio * 0.8 ? inName : inText;
+  const matched = exact || nameRatio >= NAME_THRESHOLD || categoryRatio >= CATEGORY_THRESHOLD;
+  const matchedGrams = nameRatio >= categoryRatio * 0.8 ? inName : inCategory;
   return {
     matched,
     queryGrams,
     matchedGrams,
-    percent: Math.round(Math.max(nameRatio, textRatio) * 100),
-    score: nameRatio + textRatio * 0.4 + (normalizeText(name).includes(norm) ? 1 : 0),
+    percent: Math.round(Math.max(nameRatio, categoryRatio) * 100),
+    score: nameRatio + categoryRatio * 0.4 + (exactName ? 1 : 0),
   };
 }
 
@@ -67,26 +69,28 @@ export function searchByTrigrams(items, query, getFields) {
     .sort((a, b) => b.match.score - a.match.score);
 }
 
-/** Які поля кожного типу беруть участь у пошуку. */
+const QUEST_TYPES = { Main: 'Основне завдання', Side: 'Побічне завдання', Branching: 'Розвилка' };
+
+/** Назва та категорія кожного типу записів, за якими працює пошук. */
 export const SEARCH_FIELDS = {
   weapons: (w) => ({
     name: `${w.name} ${w.nameUa} ${w.aliases || ''}`,
-    text: `${w.manufacturer} ${w.categoryUa} ${w.techType} ${w.summary}`,
+    category: `${w.category} ${w.categoryUa}`,
   }),
   cyberware: (c) => ({
     name: `${c.name} ${c.nameUa} ${c.aliases || ''}`,
-    text: `${c.manufacturer} ${c.slotUa} ${c.summary} ${c.effect}`,
+    category: `${c.slot} ${c.slotUa}`,
   }),
   characters: (c) => ({
     name: `${c.name} ${c.nameUa} ${c.aliases || ''}`,
-    text: `${c.role} ${c.faction} ${c.summary}`,
+    category: c.role,
   }),
   quests: (q) => ({
     name: `${q.title} ${q.titleUa}`,
-    text: `${q.location} ${q.faction} ${q.summary} ${q.reward}`,
+    category: `${q.act} ${QUEST_TYPES[q.type] || ''}`,
   }),
   builds: (b) => ({
-    name: `${b.name} ${b.role}`,
-    text: `${b.operatingSystem} ${b.playstyle}`,
+    name: b.name,
+    category: b.role,
   }),
 };
